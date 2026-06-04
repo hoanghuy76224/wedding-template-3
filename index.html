@@ -45,14 +45,14 @@ body{font-family:'Be Vietnam Pro',sans-serif;background:#fafafa;color:var(--text
 .topbar-icons svg{width:24px;height:24px;color:var(--text);}
 
 /* ===== MUSIC PLAYER (fixed) ===== */
-#player{position:fixed;top:60px;left:14px;z-index:300;background:#fff;border:1px solid var(--line);
-  border-radius:50px;display:flex;align-items:center;gap:10px;padding:6px 13px 6px 7px;box-shadow:0 6px 20px rgba(0,0,0,.16);}
-@media(max-width:520px){#player .info{display:none;}#player{padding:6px;gap:8px;left:10px;}}
+#player{position:fixed;top:60px;right:14px;z-index:300;background:rgba(255,255,255,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.4);
+  border-radius:50px;display:flex;align-items:center;gap:8px;padding:5px 11px 5px 6px;box-shadow:0 4px 14px rgba(0,0,0,.1);}
+@media(max-width:520px){#player .info{display:none;}#player{padding:5px;gap:7px;right:10px;}}
 #player.attn{animation:attn .5s ease 4;}
 @keyframes attn{0%,100%{transform:scale(1);}50%{transform:scale(1.12);box-shadow:0 6px 26px rgba(220,39,67,.5);}}
-#player .pp{width:34px;height:34px;border-radius:50%;background:var(--ig-grad);color:#fff;border:none;cursor:pointer;
+#player .pp{width:28px;height:28px;border-radius:50%;background:var(--ig-grad);color:#fff;border:none;cursor:pointer;
   display:flex;align-items:center;justify-content:center;flex-shrink:0;}
-#player .pp svg{width:15px;height:15px;}
+#player .pp svg{width:13px;height:13px;}
 #player .info{font-size:12px;color:var(--text2);}
 #player .info b{display:block;color:var(--text);font-size:12px;font-weight:600;}
 .eq{display:flex;gap:2px;align-items:flex-end;height:13px;}
